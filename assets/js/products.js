@@ -4082,7 +4082,7 @@ const products = [
 {
     id: 69,
 
-    title: "LifeKrafts Polyester Magnetic Mosquito Net for Doors, Auto-Closing Insect Screen (200 x 100 cm, Brown)",
+    title: "Magnetic Mosquito Net for Doors, Auto-Closing Insect Screen (200 x 100 cm, Brown)",
 
     category: "Home",
 
@@ -4148,6 +4148,74 @@ const products = [
         PackageContents: "1 Magnetic Mosquito Net and Installation Accessories",
         CountryOfOrigin: "India",
         CareInstructions: "Clean the polyester mesh gently with a soft cloth or as directed by the manufacturer. Avoid pulling the mesh forcefully. Ensure the magnetic strips remain aligned and keep the adhesive mounting surface clean and dry."
+    },
+},
+
+{
+    id: 70,
+
+    title: "The Alchemist by Paulo Coelho - Paperback Edition",
+
+    category: "Books",
+
+    images: [
+        "assets/images/alcho/alcho1.png",
+        "assets/images/alcho/alcho2.png"
+    ],
+
+    price: "₹239",
+
+    rating: "4.6",
+
+    amazon: "https://www.amazon.in/dp/8172234988?tag=homeorg12-21",
+
+    description: "Discover an inspiring story about dreams, courage and discovering your true purpose with The Alchemist by Paulo Coelho. This internationally acclaimed novel follows Santiago, a young Andalusian shepherd who travels from Spain to the Egyptian desert in search of hidden treasure. Along his journey, he encounters different people and experiences that teach him valuable lessons about life, love, destiny and listening to his heart. Through beautiful storytelling, spirituality and adventure, Paulo Coelho explores the importance of following your dreams and recognising the opportunities that life presents. This paperback edition is a wonderful addition to any personal library and makes a thoughtful gift for readers who enjoy inspirational fiction.",
+
+    review: "The Alchemist by Paulo Coelho is a meaningful and motivational novel that encourages readers to follow their dreams and believe in their journey. Its simple storytelling, memorable characters and philosophical messages make it accessible to a wide range of readers. The journey of Santiago offers valuable reflections on courage, determination, self-discovery and personal growth. It is particularly enjoyable for readers who appreciate inspirational stories with deeper life lessons. Whether you are beginning your reading journey or adding a popular classic to your collection, this book is worth exploring.",
+
+    pros: [
+        "Internationally popular inspirational novel",
+        "Written by bestselling author Paulo Coelho",
+        "Engaging story about dreams and self-discovery",
+        "Simple and accessible storytelling",
+        "Explores life lessons, courage and determination",
+        "Suitable for readers interested in philosophy and spirituality",
+        "Encourages personal growth and positive thinking",
+        "Paperback format is convenient to carry",
+        "Suitable for personal reading and gifting",
+        "A valuable addition to a fiction book collection"
+    ],
+
+    cons: [
+        "Some philosophical ideas may feel repetitive to certain readers",
+        "Readers who prefer fast-paced action may find parts slow",
+        "The symbolic storytelling may not appeal to everyone",
+        "Paperback editions may vary in print quality",
+        "Not ideal for readers who prefer highly detailed or complex plots"
+    ],
+
+    specifications: {
+        Brand: "HarperCollins",
+        Author: "Paulo Coelho",
+        Title: "The Alchemist",
+        Type: "Fiction Novel",
+        ProductType: "Inspirational Literature and Fiction",
+        BookFormat: "Paperback",
+        Language: "English",
+        Publisher: "Harper",
+        Edition: "Later Printing",
+        PublicationDate: "17 October 2005",
+        NumberOfPages: "172",
+        ReadingAge: "14 Years and Above",
+        Genre: "Fiction, Adventure, Philosophy and Inspirational Literature",
+        ISBN10: "8172234988",
+        ISBN13: "9788172234980",
+        ASIN: "8172234988",
+        ItemDimensions: "12.9 x 1.5 x 19.8 cm",
+        SuitableFor: "Teenagers and Adults",
+        SpecialFeature: "Inspirational Story About Following Your Dreams",
+        PackageContents: "1 Paperback Copy of The Alchemist",
+        CareInstructions: "Keep the book away from moisture, direct sunlight and excessive dust. Store upright on a bookshelf to maintain its condition."
     },
 },
 
