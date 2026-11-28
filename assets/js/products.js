@@ -4079,6 +4079,78 @@ const products = [
     },
 },
 
+{
+    id: 69,
+
+    title: "LifeKrafts Polyester Magnetic Mosquito Net for Doors, Auto-Closing Insect Screen (200 x 100 cm, Brown)",
+
+    category: "Home",
+
+    images: [
+        "assets/images/net/net1.png",
+        "assets/images/net/net2.png",
+        "assets/images/net/net3.png"
+    ],
+
+    price: "₹897",
+
+    rating: "4.6",
+
+    amazon: "https://www.amazon.in/dp/B07YWZMJFP?tag=homeorg12-21",
+
+    description: "Keep mosquitoes, flies and other unwanted insects outside while enjoying fresh air with the LifeKrafts Magnetic Mosquito Net for Doors. Made from durable 60 GSM polyester mesh, this auto-closing mosquito screen features built-in magnetic strips that automatically come together after someone walks through. Its convenient hands-free design makes it suitable for homes with children and pets. The net comes with self-adhesive hook tape for easy installation without complicated tools or stitching. It allows natural airflow while helping prevent insects from entering your home. With its practical design and easy installation, this magnetic door curtain is a useful addition to bedrooms, balconies and other doorways.",
+
+    review: "The LifeKrafts Magnetic Mosquito Net is a convenient solution for keeping mosquitoes and flying insects away from indoor spaces. Its polyester mesh allows fresh air to circulate while the magnetic centre closure helps the curtain close automatically after use. The self-adhesive hook tape makes installation relatively simple, and the design allows children and pets to pass through easily. It is particularly useful for frequently used doorways where a traditional mosquito net may be inconvenient. However, measuring the door frame correctly before ordering is important to ensure a proper fit.",
+
+    pros: [
+        "Helps keep mosquitoes, flies and insects outside",
+        "Durable 60 GSM polyester mesh",
+        "Built-in magnetic strips for automatic closing",
+        "Allows fresh air and natural ventilation",
+        "Convenient hands-free opening and closing",
+        "Suitable for homes with children and pets",
+        "Self-adhesive hook tape for easy installation",
+        "No stitching or complicated tools required",
+        "Suitable for bedrooms and balcony doorways",
+        "Practical alternative to traditional mosquito curtains"
+    ],
+
+    cons: [
+        "Correct door measurements are necessary before ordering",
+        "Adhesive tape may not stick equally well to every surface",
+        "Not suitable for door frames outside the selected size",
+        "Mesh may get damaged if pulled or handled roughly",
+        "Magnets may not close properly if the net is incorrectly installed",
+        "Does not completely seal gaps around an improperly fitted frame",
+        "Requires occasional cleaning to remove dust"
+    ],
+
+    specifications: {
+        Brand: "LifeKrafts",
+        Type: "Magnetic Mosquito Net",
+        ProductType: "Door Insect Protection Screen",
+        Colour: "Brown",
+        Material: "Polyester",
+        FabricDensity: "60 GSM",
+        Size: "200 x 100 cm",
+        Height: "200 cm",
+        Width: "100 cm",
+        ClosureType: "Magnetic Auto-Closing",
+        InstallationType: "Self-Adhesive Hook and Loop Tape",
+        MountingType: "Door Frame Hung",
+        AssemblyRequired: "Yes",
+        ToolsRequired: "No",
+        Airflow: "Allows Fresh Air",
+        SuitableFor: "Doors, Bedrooms and Balcony Entrances",
+        SpecialFeature: "Automatic Magnetic Centre Closure",
+        PetFriendly: "Suitable for Pets and Toddlers to Pass Through",
+        ASIN: "B07YWZMJFP",
+        PackageContents: "1 Magnetic Mosquito Net and Installation Accessories",
+        CountryOfOrigin: "India",
+        CareInstructions: "Clean the polyester mesh gently with a soft cloth or as directed by the manufacturer. Avoid pulling the mesh forcefully. Ensure the magnetic strips remain aligned and keep the adhesive mounting surface clean and dry."
+    },
+},
+
 ];
 // ==========================================
 // FINDWISE REGIONAL PRODUCT CATALOGS
