@@ -4219,6 +4219,77 @@ const products = [
     },
 },
 
+{
+    id: 71,
+
+    title: "Man's Search for Meaning: The Classic Tribute to Hope from the Holocaust by Viktor E. Frankl",
+
+    category: "Books",
+
+    images: [
+        "assets/images/man/man1.png",
+        "assets/images/man/man2.png"
+    ],
+
+    price: "₹259",
+
+    rating: "4.5",
+
+    amazon: "https://www.amazon.in/dp/1846041244?tag=homeorg12-21",
+
+    description: "Discover a powerful perspective on life, hope and finding purpose through Man's Search for Meaning by Viktor E. Frankl. Written by renowned psychiatrist and Holocaust survivor Viktor Frankl, this internationally acclaimed book explores his experiences in Nazi concentration camps and the psychological strength that helped people find meaning even in the most difficult circumstances. Through his personal experiences and psychological insights, Frankl introduces the idea that finding meaning and purpose can help individuals face suffering and life's challenges. The book also introduces logotherapy, a form of psychotherapy centred on the search for meaning. Thought-provoking and deeply inspiring, this book is a meaningful addition to any personal library and a valuable read for those interested in psychology, philosophy and personal development.",
+
+    review: "Man's Search for Meaning is a deeply thought-provoking book that offers valuable lessons about resilience, hope and the importance of finding purpose in life. Viktor Frankl combines his personal experiences during the Holocaust with psychological observations to explain how meaning can help people navigate difficult circumstances. The book encourages readers to reflect on their attitudes, choices and responsibilities in life. Its straightforward writing and powerful message make it an important read for people interested in psychology, philosophy and personal growth. However, its historical subject matter is emotionally intense and may be challenging for some readers.",
+
+    pros: [
+        "Written by renowned psychiatrist Viktor E. Frankl",
+        "Internationally acclaimed and widely read book",
+        "Explores the importance of finding meaning in life",
+        "Introduces the concept of logotherapy",
+        "Offers insights into resilience and human psychology",
+        "Encourages reflection and personal growth",
+        "Combines real-life experiences with psychological insights",
+        "Suitable for readers interested in philosophy and psychology",
+        "Compact paperback format",
+        "A meaningful gift for readers and book lovers"
+    ],
+
+    cons: [
+        "Contains emotionally intense descriptions of Holocaust experiences",
+        "Some psychological concepts may require careful reading",
+        "Not a conventional motivational or self-help book",
+        "The historical subject matter may be difficult for some readers",
+        "Readers looking for light or entertaining fiction may not enjoy it"
+    ],
+
+    specifications: {
+        Brand: "Rider",
+        Author: "Viktor E. Frankl",
+        Title: "Man's Search for Meaning",
+        Subtitle: "The Classic Tribute to Hope from the Holocaust",
+        Type: "Non-Fiction Book",
+        ProductType: "Psychology, Philosophy and Inspirational Literature",
+        BookFormat: "Paperback",
+        Language: "English",
+        Publisher: "Rider",
+        Edition: "Exported Edition",
+        PublicationDate: "February 2008",
+        NumberOfPages: "160",
+        ReadingAge: "17 Years and Above",
+        Genre: "Psychology, Philosophy, Memoir and Personal Development",
+        ISBN10: "1846041244",
+        ISBN13: "9781846041242",
+        ASIN: "1846041244",
+        ItemDimensions: "17.8 x 10.8 x 1 cm",
+        ItemWeight: "100 Grams",
+        SuitableFor: "Young Adults and Adults",
+        SpecialFeature: "Personal Memoir and Introduction to Logotherapy",
+        KeyTopics: "Purpose, Meaning, Hope, Resilience and Human Psychology",
+        PackageContents: "1 Paperback Copy of Man's Search for Meaning",
+        CareInstructions: "Keep away from moisture, direct sunlight and excessive dust. Store in a clean, dry place to maintain the book's condition."
+    },
+},
+
 ];
 // ==========================================
 // FINDWISE REGIONAL PRODUCT CATALOGS
