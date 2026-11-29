@@ -4290,6 +4290,90 @@ const products = [
     },
 },
 
+{
+    id: 72,
+
+    title: "Aromatherapy Scented Candles Set of 4 - Sleep, Destress, Focus, Meditate, Relax and Rejuvenate",
+
+    category: "Gifts",
+
+    images: [
+        "assets/images/candel/candel1.png",
+        "assets/images/candel/candel2.png",
+        "assets/images/candel/candel3.png"
+    ],
+
+    price: "₹649",
+
+    rating: "4.3",
+
+    amazon: "https://www.amazon.in/dp/B0DRYK5WP8?tag=homeorg12-21",
+
+    description: "Create a relaxing and inviting atmosphere at home with the EM5 Aromatherapy Scented Candles Gift Set. This collection includes 4 beautifully designed scented candles, each weighing 100g and housed in elegant glass containers. The set features four fragrance combinations designed for different moods and occasions: Cacao and Orris for relaxation, Orange and Peach for a pleasant ambience, Citrus and Sea Salt for a refreshing atmosphere, and Mahogany and Sage for focus and meditation. Made with 100% natural wax and lead-free wicks, these candles offer a clean-burning experience. Whether you want to enhance your bedroom decor, create a peaceful meditation corner, enjoy a cosy evening or find a thoughtful gift, this scented candle set is a lovely addition to your home.",
+
+    review: "The EM5 Aromatherapy Scented Candles Set of 4 is a stylish home fragrance collection suitable for people who enjoy creating a cosy and relaxing atmosphere. Each candle offers a different fragrance experience, making the set versatile for different moods and occasions. The glass containers give the candles an elegant appearance, while the natural wax and lead-free wicks add to their appeal. They can be used for home decoration, meditation spaces, bedrooms and special occasions. The variety of fragrances also makes this set a thoughtful gifting option for birthdays, anniversaries and festive celebrations.",
+
+    pros: [
+        "Set includes 4 different scented candles",
+        "100g candle in each glass container",
+        "Made with 100% natural wax",
+        "Lead-free wicks",
+        "Four different fragrance combinations",
+        "Cacao and Orris fragrance for a relaxing ambience",
+        "Orange and Peach fragrance for a pleasant atmosphere",
+        "Citrus and Sea Salt fragrance for a refreshing feel",
+        "Mahogany and Sage fragrance for focus and meditation",
+        "Elegant glass containers suitable for home decor",
+        "Suitable for bedrooms, living rooms and meditation spaces",
+        "Thoughtful gift option for birthdays and anniversaries",
+        "Suitable for festive and special occasions"
+    ],
+
+    cons: [
+        "Fragrance preferences may differ from person to person",
+        "Each candle contains only 100g of wax",
+        "Glass containers require careful handling",
+        "Scent strength may vary depending on room size",
+        "Candles require supervision while burning",
+        "Not suitable for unattended use",
+        "Burn time may vary depending on usage conditions",
+        "May not be suitable for people sensitive to fragrances"
+    ],
+
+    specifications: {
+        Brand: "EM5",
+        Type: "Aromatherapy Scented Candles",
+        ProductType: "Home Fragrance and Decorative Candles",
+        Colour: "White",
+        Material: "100% Natural Wax",
+        ContainerMaterial: "Glass",
+        CandleType: "Container Candle",
+        NumberOfCandles: "4",
+        WeightPerCandle: "100 Grams",
+        TotalWaxWeight: "400 Grams",
+        TotalPackageWeight: "460 Grams",
+        FragranceSet: "Aromatherapy Set of 4",
+        Fragrance1: "Cacao and Orris - Sleep and Relaxation",
+        Fragrance2: "Orange and Peach - Destress and Calm",
+        Fragrance3: "Citrus and Sea Salt - Refresh and Rejuvenate",
+        Fragrance4: "Mahogany and Sage - Focus and Meditate",
+        WickType: "Lead-Free Wick",
+        BurnTime: "Up to 30-40 Hours (verify exact listing variant)",
+        MaterialTypeFree: "Lead-Free, Paraben-Free, Phosphate-Free, Phthalate-Free and Sulphate-Free",
+        IndoorOutdoorUsage: "Indoor",
+        Shape: "Cylindrical",
+        Theme: "Aromatherapy and Wellness",
+        Occasion: "Birthday, Anniversary, Christmas, Diwali and Valentine's Day",
+        SuitableFor: "Home, Bedroom, Living Room and Meditation Spaces",
+        SpecialFeature: "Four Fragrance Combinations with Natural Wax",
+        ASIN: "B0DRYK5WP8",
+        Manufacturer: "Stem Formulation Pvt. Ltd.",
+        CountryOfOrigin: "India",
+        PackageContents: "4 Aromatherapy Scented Glass Jar Candles",
+        CareInstructions: "Place candles on a stable, heat-resistant surface. Keep away from curtains, children and pets. Never leave a burning candle unattended. Trim the wick before use as recommended by the manufacturer and allow the wax to cool before handling."
+    },
+},
+
 ];
 // ==========================================
 // FINDWISE REGIONAL PRODUCT CATALOGS
