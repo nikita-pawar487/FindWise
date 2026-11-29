@@ -4374,6 +4374,91 @@ const products = [
     },
 },
 
+{
+    id: 73,
+
+    title: "Rapid Rumble - Fast-Paced Category Board and Card Game for Kids, Teens and Adults",
+
+    category: "Gifts",
+
+    images: [
+        "assets/images/rumble/rumble1.png",
+        "assets/images/rumble/rumble2.png",
+        "assets/images/rumble/rumble3.png",
+        "assets/images/rumble/rumble4.png",
+        "assets/images/rumble/rumble5.png",
+        "assets/images/rumble/rumble6.png"
+    ],
+
+    price: "₹617",
+
+    rating: "4.4",
+
+    amazon: "https://www.amazon.in/dp/B09NYD15ZH?tag=homeorg12-21",
+
+    description: "Bring excitement and laughter to family game nights with Skillmatics Rapid Rumble, a fast-paced category game designed for kids, teenagers and adults aged 6 and above. This entertaining word game challenges players to think quickly, come up with creative answers and match letters to different categories before the timer runs out. The game includes 120 category cards, 100 letter cards, a wooden die and a timer, offering plenty of opportunities for exciting and competitive rounds. Players explore categories such as animals, things, culture, science and nature while improving their vocabulary, quick thinking and creative skills. Suitable for 2 to 5 players, this engaging game is perfect for family gatherings, parties, holidays and fun-filled evenings with friends.",
+
+    review: "Skillmatics Rapid Rumble is an entertaining and interactive word game that combines quick thinking, creativity and friendly competition. Its simple gameplay makes it easy for children and adults to participate together. The variety of category cards keeps every round interesting, while the timer adds excitement and encourages players to think quickly. It is a great option for family game nights, birthday gatherings and social occasions. The compact box also makes it convenient to carry while travelling. Overall, it offers an enjoyable combination of entertainment and learning for people who love word games and group activities.",
+
+    pros: [
+        "Fast-paced and entertaining category-based word game",
+        "Includes 120 category cards",
+        "Comes with 100 letter cards",
+        "Includes 1 wooden die and 1 timer",
+        "Suitable for 2 to 5 players",
+        "Designed for children aged 6 and above",
+        "Can be enjoyed by teenagers and adults",
+        "Encourages quick thinking and vocabulary development",
+        "Helps develop creativity and communication skills",
+        "Multiple categories keep gameplay interesting",
+        "Easy to learn and play",
+        "Compact and travel-friendly packaging",
+        "Great for family game nights and parties",
+        "Thoughtful birthday and Christmas gift option"
+    ],
+
+    cons: [
+        "Requires at least 2 players",
+        "May become challenging for younger children",
+        "Players need a good understanding of words and categories",
+        "Fast-paced gameplay may not suit everyone",
+        "Requires a timer to maintain the excitement of each round",
+        "Some category questions may be more difficult than others",
+        "Not designed for solo gameplay"
+    ],
+
+    specifications: {
+        Brand: "Skillmatics",
+        Type: "Category Board and Card Game",
+        ProductType: "Educational Family Party Game",
+        ModelNumber: "SKILL201RR",
+        Colour: "Multicolour",
+        Material: "Paper, Plastic and Wood",
+        NumberOfPlayers: "2-5 Players",
+        RecommendedAge: "6 Years and Above",
+        PlayingTime: "Approximately 20 Minutes",
+        NumberOfCategoryCards: "120",
+        NumberOfLetterCards: "100",
+        TotalCards: "220",
+        IncludedAccessories: "1 Wooden Die and 1 Timer",
+        GameCategories: "Animals, Things, Culture, Science and Nature",
+        GameType: "Fast-Paced Word and Category Game",
+        EducationalObjective: "Vocabulary, Quick Thinking, Creativity, Communication and Problem-Solving",
+        IndoorOutdoorUsage: "Indoor",
+        AssemblyRequired: "No",
+        PackageDimensions: "21 x 18.3 x 5 cm",
+        ItemWeight: "508 Grams",
+        SuitableFor: "Kids, Teenagers, Adults and Families",
+        SpecialFeature: "Fast-Paced Gameplay with 120 Category Cards",
+        Award: "2022 Parents' Picks Awards Winner",
+        ASIN: "B09NYD15ZH",
+        Manufacturer: "Grasper Global Private Limited",
+        CountryOfOrigin: "India",
+        PackageContents: "120 Category Cards, 100 Letter Cards, 1 Wooden Die, 1 Timer and 1 Instruction Manual",
+        CareInstructions: "Store all cards and accessories in the original box after playing. Keep away from moisture and direct sunlight. Handle the cards carefully and store the wooden die and timer safely."
+    },
+},
+
 ];
 // ==========================================
 // FINDWISE REGIONAL PRODUCT CATALOGS
