@@ -4459,6 +4459,83 @@ const products = [
     },
 },
 
+{
+    id: 74,
+
+    title: "Bonsenkitchen Rechargeable Milk Frother – 3-Speed Electric Coffee Whisk ☕",
+    category: "Home",
+
+    images: [
+        "assets/images/milk/milk1.png",
+        "assets/images/milk/milk2.png",
+        "assets/images/milk/milk3.png",
+        "assets/images/milk/milk4.png",
+    ],
+
+    price: "₹199",
+
+    rating: "4.1",
+
+    amazon: "https://www.amazon.in/dp/B0FND3Y4N4?tag=homeorg12-21",
+
+    description: "Make your favourite café-style drinks at home with the Bonsenkitchen Rechargeable Milk Frother and Coffee Whisker. Designed with innovative dual spring technology, this handheld electric frother helps create smooth and creamy milk foam for cappuccinos, lattes, hot chocolate and other beverages. It features three adjustable speed modes, allowing you to customise the frothing consistency according to your preference. Its rechargeable design eliminates the need for disposable batteries and offers convenient cordless operation. The lightweight and compact body makes it easy to use and store, while the included stand keeps the frother organised on your kitchen counter. Whether you enjoy homemade coffee, matcha or milk-based drinks, this practical kitchen accessory makes everyday beverage preparation easier.",
+
+    review: "The Bonsenkitchen Rechargeable Milk Frother is a convenient kitchen accessory for coffee and beverage lovers. Its dual spring mechanism and three speed settings provide flexibility when preparing different types of drinks. The rechargeable design makes it more convenient than traditional battery-operated frothers, while its lightweight construction makes it comfortable to handle. The included stand is useful for keeping the appliance organised between uses. It is suitable for preparing milk foam for cappuccinos and lattes, as well as mixing matcha and other beverages. Overall, it is a useful option for anyone who enjoys preparing café-style drinks at home without investing in expensive coffee equipment.",
+
+    pros: [
+        "Rechargeable design for cordless operation",
+        "Innovative dual spring frothing mechanism",
+        "Three adjustable speed modes",
+        "Suitable for preparing creamy milk foam",
+        "Useful for cappuccinos, lattes and hot chocolate",
+        "Can also be used for mixing matcha and other beverages",
+        "Lightweight and compact design",
+        "Includes a convenient storage stand",
+        "Low-noise operation",
+        "No disposable batteries required",
+        "Suitable for everyday home use",
+        "Convenient alternative to manual milk frothing"
+    ],
+
+    cons: [
+        "Limited to handheld frothing and mixing tasks",
+        "Requires charging before use",
+        "Not designed for heating milk",
+        "Hand washing is recommended",
+        "Battery performance may vary depending on usage",
+        "May require practice to achieve the preferred foam consistency",
+        "Not a replacement for a full-size electric milk frother"
+    ],
+
+    specifications: {
+        Brand: "Bonsenkitchen",
+        Type: "Rechargeable Milk Frother",
+        ProductType: "Electric Coffee Frother and Handheld Mixer",
+        ModelNumber: "cvb",
+        ModelName: "New",
+        Colour: "Multicolour",
+        Material: "Plastic",
+        EnclosureMaterial: "Plastic",
+        FrothingMechanism: "Dual Spring",
+        NumberOfSpeedModes: "3",
+        PowerSource: "Rechargeable Battery",
+        OperationType: "Cordless Handheld",
+        NoiseLevel: "Low Noise Operation",
+        Weight: "180 Grams",
+        ItemDimensions: "10 x 10 cm",
+        IncludedComponents: "Milk Frother, Stand and Flat Beater",
+        SpecialFeature: "Dual Spring Technology and Three Speed Settings",
+        RecommendedUses: "Milk Frothing, Coffee, Cappuccino, Latte, Matcha and Hot Chocolate",
+        SuitableFor: "Home and Personal Use",
+        ChargingFeature: "Rechargeable",
+        BatteryLife: "Up to 30 Days as Advertised; Depends on Usage",
+        ASIN: "B0FND3Y4N4",
+        CountryOfOrigin: "China",
+        PackageContents: "1 Rechargeable Milk Frother, 1 Stand and Included Frothing Accessories",
+        CareInstructions: "Hand wash only. Clean the whisk attachment carefully after use. Do not immerse the motor handle or charging components in water. Allow the appliance to dry completely before storing."
+    },
+},
+
 ];
 // ==========================================
 // FINDWISE REGIONAL PRODUCT CATALOGS
