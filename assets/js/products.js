@@ -4536,6 +4536,152 @@ const products = [
     },
 },
 
+{
+    id: 75,
+
+    title: "Mughal Floral Handpainted Ceramic Storage Jars with Wooden Lids – Set of 2",
+
+    category: "Home",
+
+    images: [
+        "assets/images/mughal/mughal1.png",
+        "assets/images/mughal/mughal2.png",
+        "assets/images/mughal/mughal3.png",
+        "assets/images/mughal/mughal4.png"
+    ],
+
+    price: "₹996",
+
+    rating: "4.4",
+
+    amazon: "https://www.amazon.in/dp/B083748VM7?tag=homeorg12-21",
+
+    description: "Add a touch of traditional elegance to your kitchen with the ExclusiveLane Mughal Floral Handpainted Ceramic Storage Jars. This beautiful set of two decorative containers features intricate Mughal-inspired floral artwork that brings colour and charm to your kitchen countertops. Each jar comes with a wooden lid that helps keep stored items covered and organised. Made from ceramic, these versatile containers are suitable for storing snacks, dry condiments, spices and other small kitchen essentials. Their compact cylindrical design makes them easy to place on shelves, countertops or dining tables. Combining decorative appeal with everyday functionality, these jars are a lovely addition to kitchens that appreciate traditional Indian craftsmanship and stylish storage solutions.",
+
+    review: "The ExclusiveLane Mughal Floral Ceramic Storage Jars are a stylish choice for anyone looking to organise kitchen essentials while adding a decorative touch to their space. The handpainted floral patterns give the containers a distinctive traditional appearance, while the wooden lids complement the ceramic finish. The set of two jars provides convenient storage for snacks, dry ingredients and condiments. Their compact size makes them suitable for kitchen shelves and countertops. Overall, these jars combine attractive design with practical everyday storage, making them a useful addition to a traditional or modern kitchen.",
+
+    pros: [
+        "Beautiful handpainted Mughal floral design",
+        "Set includes two ceramic storage jars",
+        "Comes with decorative wooden lids",
+        "Suitable for storing snacks and dry ingredients",
+        "Can be used for spices and dry condiments",
+        "Compact cylindrical design",
+        "Adds a traditional decorative touch to kitchens",
+        "Made from ceramic material",
+        "Useful for organising kitchen countertops",
+        "Suitable for everyday storage",
+        "Combines decoration with functionality"
+    ],
+
+    cons: [
+        "Ceramic material can break if dropped",
+        "Not suitable for storing large quantities",
+        "Wooden lids require careful handling",
+        "Not completely airtight unless the lid fit is confirmed",
+        "Requires careful cleaning to maintain the handpainted finish",
+        "May take up additional shelf space",
+        "Not suitable for storing liquids"
+    ],
+
+    specifications: {
+        Brand: "ExclusiveLane",
+        ProductType: "Ceramic Storage Jars",
+        Collection: "Mughal",
+        Material: "Ceramic",
+        LidMaterial: "Sheesham Wood",
+        Colour: "Red with Multicoloured Floral Design and Brown",
+        Design: "Handpainted Mughal Floral Pattern",
+        PackageQuantity: "2 Jars",
+        Capacity: "Approximately 380–410 ml per jar; verify exact listing variant",
+        Shape: "Cylindrical",
+        ItemDimensions: "9 x 9 x 13.1 cm",
+        ItemWeight: "754 Grams",
+        ClosureType: "Wooden Lid",
+        SpecialFeatures: "Handpainted Design, Decorative Wooden Lids",
+        RecommendedUses: "Kitchen Storage, Snacks, Dry Condiments and Spices",
+        SuitableFor: "Home and Kitchen Use",
+        DishwasherSafe: "Listed as dishwasher safe; check lid care separately",
+        MicrowaveSafe: "Listed as microwave safe; wooden lids should be removed",
+        IncludedComponents: "2 Ceramic Jars and 2 Wooden Lids",
+        Manufacturer: "ExclusiveLane",
+        ASIN: "B083748VM7",
+        CountryOfOrigin: "Check Amazon listing",
+        CareInstructions: "Handle carefully to avoid breakage. Clean ceramic jars gently and keep wooden lids dry. Remove wooden lids before microwave use. Follow the manufacturer's care instructions."
+    },
+},
+
+{
+    id: 76,
+
+    title: "The Mountain Is You: Transforming Self-Sabotage Into Self-Mastery by Brianna Wiest",
+
+    category: "Books",
+
+    images: [
+        "assets/images/the/the1.png",
+        "assets/images/the/the2.png",
+        "assets/images/the/the3.png"
+    ],
+
+    price: "₹299",
+
+    rating: "4.5",
+
+    amazon: "https://www.amazon.in/dp/9355434146?tag=homeorg12-21",
+
+    description: "Discover how to overcome self-sabotage and unlock your true potential with The Mountain Is You by Brianna Wiest. This insightful self-help book explores why people sometimes stand in the way of their own growth and how conflicting emotions, habits and fears can prevent positive change. Through ideas about emotional intelligence, self-awareness, resilience and personal transformation, the author encourages readers to understand their behaviours and develop healthier patterns. The book explains how difficult experiences and internal struggles can become opportunities for personal growth. It offers a thoughtful approach to overcoming limiting beliefs, understanding yourself better and moving towards the person you want to become. A meaningful read for anyone interested in self-improvement, mindset development and emotional growth.",
+
+    review: "The Mountain Is You is an inspiring self-help book for readers who want to understand their inner struggles and make meaningful changes in their lives. Brianna Wiest explores the reasons behind self-sabotaging behaviour and explains how greater self-awareness can help people break unhelpful patterns. Its focus on emotional intelligence, resilience and personal responsibility makes it relevant for anyone working towards personal growth. The book encourages readers to reflect on their habits, understand their fears and take steps towards a healthier mindset. Overall, it is a thoughtful choice for readers interested in self-discovery, motivation and self-mastery.",
+
+    pros: [
+        "Explores the reasons behind self-sabotaging behaviour",
+        "Encourages self-awareness and emotional intelligence",
+        "Provides insights into personal growth and transformation",
+        "Focuses on overcoming limiting beliefs and negative habits",
+        "Encourages resilience and a positive mindset",
+        "Useful for readers interested in self-improvement",
+        "Discusses emotional patterns and personal challenges",
+        "Encourages reflection and meaningful behavioural changes",
+        "Suitable for personal development reading",
+        "Paperback format makes it convenient to carry",
+        "Written in an accessible and reflective style"
+    ],
+
+    cons: [
+        "Some ideas may feel repetitive to experienced self-help readers",
+        "Focuses more on reflection and mindset than step-by-step exercises",
+        "Some concepts may require repeated reading and reflection",
+        "May not appeal to readers who prefer research-heavy books",
+        "Personal growth requires applying the ideas consistently"
+    ],
+
+    specifications: {
+        Title: "The Mountain Is You: Transforming Self-Sabotage Into Self-Mastery",
+        Author: "Brianna Wiest",
+        Publisher: "Amaryllis (An Imprint of Manjul Publishing House)",
+        PublicationDate: "25 November 2023",
+        Edition: "First Edition",
+        Language: "English",
+        Format: "Paperback",
+        NumberOfPages: "248 Pages",
+        ISBN10: "9355434146",
+        ISBN13: "9789355434142",
+        Genre: "Self-Help and Personal Development",
+        Category: "Health, Family and Personal Development",
+        ReadingAge: "17 Years and Up",
+        ItemWeight: "210 Grams",
+        ItemDimensions: "20 x 13 x 1.5 cm",
+        CountryOfOrigin: "India",
+        NetQuantity: "1 Book",
+        SpecialFeatures: "Self-Discovery, Emotional Intelligence and Personal Transformation",
+        RecommendedFor: "Readers interested in self-improvement, mindset development and emotional growth",
+        SuitableFor: "Students, Young Adults and Adult Readers",
+        ASIN: "9355434146",
+        CareInstructions: "Keep away from moisture, direct sunlight and excessive bending. Store in a clean, dry place."
+    },
+},
+
 ];
 // ==========================================
 // FINDWISE REGIONAL PRODUCT CATALOGS
