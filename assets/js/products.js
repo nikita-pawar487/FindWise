@@ -4682,6 +4682,85 @@ const products = [
     },
 },
 
+{
+    id: 77,
+
+    title: "Ceramic Coffee Mug with Lid and Spoon, 420ml – Green",
+
+    category: "Gifts",
+
+    images: [
+        "assets/images/green/green1.png",
+        "assets/images/green/green2.png",
+        "assets/images/green/green3.png",
+        "assets/images/green/green4.png"
+    ],
+
+    price: "₹520",
+
+    rating: "4.4",
+
+    amazon: "https://www.amazon.in/dp/B09MC11K5S?tag=homeorg12-21",
+
+    description: "Make your everyday coffee and tea moments more enjoyable with the NYRWANA Love Your Life Ceramic Coffee Mug. Featuring an attractive green finish and a cheerful Love Your Life design, this 420ml ceramic mug adds a charming touch to your kitchen, office desk or coffee corner. It comes with a matching lid and spoon, making it a convenient choice for enjoying your favourite beverages. The generous capacity is suitable for coffee, tea, milk, hot chocolate and other drinks. Its stylish appearance also makes it a thoughtful gift for birthdays, anniversaries, festivals and other special occasions. Combining everyday usefulness with an attractive design, this mug is a lovely addition to your drinkware collection.",
+
+    review: "The NYRWANA Love Your Life Coffee Mug is a stylish and practical option for everyday beverage use. Its green colour and attractive printed design make it stand out from ordinary coffee mugs. The 420ml capacity provides enough space for a generous serving of coffee or tea, while the included lid and spoon add convenience. The ceramic construction gives it a solid feel, and its gift-friendly design makes it suitable for presenting to friends and family. Overall, it is a charming choice for anyone who enjoys attractive drinkware and thoughtful everyday gifts.",
+
+    pros: [
+        "Attractive Love Your Life printed design",
+        "Stylish green colour",
+        "420ml capacity for everyday beverages",
+        "Made from ceramic material",
+        "Includes a matching lid and spoon",
+        "Suitable for coffee, tea, milk and hot chocolate",
+        "Microwave safe according to the listing",
+        "Dishwasher safe according to the listing",
+        "Suitable for home and office use",
+        "Thoughtful birthday and anniversary gift",
+        "Reusable and convenient for daily use",
+        "Adds a decorative touch to your coffee corner"
+    ],
+
+    cons: [
+        "Ceramic material can break if dropped",
+        "May feel heavy compared with plastic mugs",
+        "Lid may not provide a completely airtight seal",
+        "Requires careful handling and storage",
+        "Not suitable for carrying inside a bag without checking lid security",
+        "Printed design may require gentle care",
+        "Only one mug is included in the set"
+    ],
+
+    specifications: {
+        Brand: "NYRWANA",
+        ProductType: "Ceramic Coffee Mug",
+        ModelName: "Love Your Life",
+        ModelNumber: "Love your life - Green",
+        Colour: "Green",
+        Material: "Ceramic",
+        Finish: "Matte",
+        Capacity: "420 Millilitres",
+        Shape: "Novelty",
+        Pattern: "Modern",
+        Design: "Love Your Life Printed Design",
+        IncludedAccessories: "Lid and Spoon",
+        SetContents: "Coffee Mug with Lid and Spoon",
+        NumberOfItems: "1 Mug Set",
+        ItemDimensions: "13 x 12.5 cm",
+        ItemWeight: "710 Grams",
+        MicrowaveSafe: "Yes, as listed",
+        DishwasherSafe: "Yes, as listed",
+        RecommendedUses: "Coffee, Tea, Milk, Hot Chocolate and Other Beverages",
+        SuitableFor: "Home and Office Use",
+        Occasion: "Birthday, Anniversary and Festive Gifting",
+        SpecialFeatures: "420ml Capacity, Ceramic Construction, Lid and Spoon",
+        Reusability: "Reusable",
+        CountryOfOrigin: "China",
+        ASIN: "B09MC11K5S",
+        CareInstructions: "Wash with water and mild dishwashing liquid. Handle carefully to avoid breakage. Follow the manufacturer's instructions for cleaning the lid and spoon."
+    },
+},
+
 ];
 // ==========================================
 // FINDWISE REGIONAL PRODUCT CATALOGS
